@@ -1,15 +1,17 @@
 # Cozy Fonts
 
-Cozy Fonts 是 Minecraft Java 版資源包，取自零雾〇五（Fogg05）的 CozyUI Plus，僅保留字體。想沿用目前的介面外觀，同時使用 CozyUI Plus 的字體，可以單獨安裝這個版本。
+**English** · [繁體中文（台灣）](README.zh-TW.md) · [简体中文（中国）](README.zh-CN.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md)
 
-[下載 Cozy Fonts.zip](https://raw.githubusercontent.com/ap2332/Cozy-Fonts/main/Cozy%20Fonts.zip)
+Cozy Fonts is a resource pack for Minecraft: Java Edition. It retains only the fonts from CozyUI Plus by 零雾〇五 (Fogg05). Install this version on its own to use the CozyUI Plus fonts without changing the look of your current interface.
 
-## 安裝
+[Download Cozy Fonts.zip](https://raw.githubusercontent.com/ap2332/Cozy-Fonts/main/Cozy%20Fonts.zip)
 
-1. 在 Minecraft 開啟「選項」→「資源包」→「開啟資源包資料夾」。
-2. 將下載的 ZIP 原檔放入資料夾，無須解壓縮。
-3. 回到遊戲，啟用 Cozy Fonts 並按「完成」。若其他資源包也會更換字體，請將 Cozy Fonts 移到它們上方。
+## Installation
 
-## 原作
+1. In Minecraft, open Options → Resource Packs → Open Pack Folder.
+2. Place the downloaded ZIP in that folder as is. Do not extract it.
+3. Return to the game, enable Cozy Fonts, and click Done. If other resource packs also replace fonts, move Cozy Fonts above them.
 
-完整的 CozyUI Plus 由零雾〇五（Fogg05,?~2025,RIP）製作，可在 [GitHub](https://github.com/Fogg05/CozyUI-Plus) 或 [Modrinth](https://modrinth.com/resourcepack/cozyui-plus) 查看。
+## Original project
+
+The complete CozyUI Plus pack was created by 零雾〇五 (Fogg05, ?–2025, RIP) and is available on [GitHub](https://github.com/Fogg05/CozyUI-Plus) or [Modrinth](https://modrinth.com/resourcepack/cozyui-plus).
