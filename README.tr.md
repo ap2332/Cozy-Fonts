@@ -10,7 +10,10 @@ Cozy Fonts, Minecraft: Java Edition için bir kaynak paketidir. 零雾〇五 (Fo
 
 1. Minecraft’ta Seçenekler → Kaynak Paketleri → Paket Klasörünü Aç yolunu izleyin.
 2. İndirdiğiniz ZIP dosyasını çıkarmadan olduğu gibi klasöre yerleştirin.
-3. Oyuna dönün, Cozy Fonts’u etkinleştirin ve Bitti’ye tıklayın. Başka kaynak paketleri de yazı tiplerini değiştiriyorsa Cozy Fonts’u onların üstüne taşıyın.
+3. Oyuna dönün.
+4. Cozy Fonts’u etkinleştirin.
+5. Başka kaynak paketleri de yazı tiplerini değiştiriyorsa Cozy Fonts’u onların üstüne taşıyın.
+6. Bitti’ye tıklayın.
 
 ## Özgün proje
 

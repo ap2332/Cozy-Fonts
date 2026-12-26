@@ -10,7 +10,10 @@ Cozy Fonts 是 Minecraft Java 版資源包，取自零雾〇五（Fogg05）的 C
 
 1. 在 Minecraft 開啟「選項」→「資源包」→「開啟資源包資料夾」。
 2. 將下載的 ZIP 原檔放入資料夾，無須解壓縮。
-3. 回到遊戲，啟用 Cozy Fonts 並按「完成」。若其他資源包也會更換字體，請將 Cozy Fonts 移到它們上方。
+3. 回到遊戲。
+4. 啟用 Cozy Fonts。
+5. 若其他資源包也會更換字體，請將 Cozy Fonts 移到它們上方。
+6. 按「完成」。
 
 ## 原作
 

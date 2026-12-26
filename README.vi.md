@@ -10,7 +10,10 @@ Cozy Fonts là gói tài nguyên dành cho Minecraft: Java Edition, chỉ giữ 
 
 1. Trong Minecraft, mở Tùy chọn → Gói tài nguyên → Mở thư mục gói.
 2. Đặt nguyên tệp ZIP đã tải xuống vào thư mục, không giải nén.
-3. Quay lại trò chơi, bật Cozy Fonts rồi nhấn Xong. Nếu có gói tài nguyên khác cũng thay đổi phông chữ, hãy chuyển Cozy Fonts lên trên các gói đó.
+3. Quay lại trò chơi.
+4. Bật Cozy Fonts.
+5. Nếu có gói tài nguyên khác cũng thay đổi phông chữ, hãy chuyển Cozy Fonts lên trên các gói đó.
+6. Nhấn Xong.
 
 ## Dự án gốc
 

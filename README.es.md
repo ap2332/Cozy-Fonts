@@ -10,7 +10,10 @@ Cozy Fonts es un paquete de recursos para Minecraft: Java Edition que conserva �
 
 1. En Minecraft, abre Opciones → Paquetes de recursos → Abrir carpeta de paquetes.
 2. Coloca el archivo ZIP descargado en esa carpeta tal cual, sin descomprimirlo.
-3. Vuelve al juego, activa Cozy Fonts y pulsa Hecho. Si otros paquetes de recursos también cambian las fuentes, coloca Cozy Fonts por encima de ellos.
+3. Vuelve al juego.
+4. Activa Cozy Fonts.
+5. Si otros paquetes de recursos también cambian las fuentes, coloca Cozy Fonts por encima de ellos.
+6. Pulsa Hecho.
 
 ## Proyecto original
 

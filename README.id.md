@@ -10,7 +10,10 @@ Cozy Fonts adalah paket sumber daya untuk Minecraft: Java Edition yang hanya men
 
 1. Di Minecraft, buka Opsi → Paket Sumber Daya → Buka Folder Paket.
 2. Masukkan berkas ZIP yang diunduh ke folder tersebut tanpa mengekstraknya.
-3. Kembali ke permainan, aktifkan Cozy Fonts, lalu klik Selesai. Jika paket lain juga mengganti fon, pindahkan Cozy Fonts ke atas paket-paket tersebut.
+3. Kembali ke permainan.
+4. Aktifkan Cozy Fonts.
+5. Jika paket lain juga mengganti fon, pindahkan Cozy Fonts ke atas paket-paket tersebut.
+6. Klik Selesai.
 
 ## Proyek asli
 
