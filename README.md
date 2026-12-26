@@ -1,4 +1,4 @@
-# Cozy Fonts
+# ![2332's Cozy Fonts](docs/assets/2332s-cozy-fonts.svg)
 
 **English** · [繁體中文（台灣）](README.zh-TW.md) · [简体中文（中国）](README.zh-CN.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md)
 
@@ -18,4 +18,4 @@ Cozy Fonts is a resource pack for Minecraft: Java Edition. It contains only the 
 
 ## Original project
 
-零雾〇五 (Fogg05, ?–2025, RIP) created the complete CozyUI Plus pack. You can find it on [GitHub](https://github.com/Fogg05/CozyUI-Plus) or [Modrinth](https://modrinth.com/resourcepack/cozyui-plus).
+零雾〇五 (Fogg05, Deceased in 20XX) created the complete CozyUI Plus pack. You can find it on [GitHub](https://github.com/Fogg05/CozyUI-Plus) or [Modrinth](https://modrinth.com/resourcepack/cozyui-plus).

@@ -1,4 +1,4 @@
-# Cozy Fonts
+# ![2332's Cozy Fonts](docs/assets/2332s-cozy-fonts.svg)
 
 [English](README.md) · [繁體中文（台灣）](README.zh-TW.md) · [简体中文（中国）](README.zh-CN.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md) · **Türkçe**
 
@@ -17,4 +17,4 @@ Cozy Fonts, Minecraft: Java Edition için bir kaynak paketidir. 零雾〇五 (Fo
 
 ## Özgün proje
 
-Tam CozyUI Plus paketi 零雾〇五 (Fogg05, ?–2025, huzur içinde yatsın) tarafından hazırlanmıştır. Bulabileceğiniz yerler: [GitHub](https://github.com/Fogg05/CozyUI-Plus) veya [Modrinth](https://modrinth.com/resourcepack/cozyui-plus).
+Tam CozyUI Plus paketi 零雾〇五 (Fogg05, 20XX yılında vefat etti) tarafından hazırlanmıştır. Bulabileceğiniz yerler: [GitHub](https://github.com/Fogg05/CozyUI-Plus) veya [Modrinth](https://modrinth.com/resourcepack/cozyui-plus).
