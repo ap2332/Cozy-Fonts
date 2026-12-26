@@ -17,4 +17,6 @@ Cozy Fonts é um pacote de recursos para Minecraft: Java Edition que mantém ape
 
 ## Projeto original
 
-O pacote completo CozyUI Plus foi criado por 零雾〇五 (Fogg05, faleceu em 20XX) e está disponível no [GitHub](https://github.com/Fogg05/CozyUI-Plus) ou no [Modrinth](https://modrinth.com/resourcepack/cozyui-plus).
+O pacote completo CozyUI Plus foi criado por 零雾〇五 (Fogg05, faleceu em 2025) e está disponível no [GitHub](https://github.com/Fogg05/CozyUI-Plus) ou no [Modrinth](https://modrinth.com/resourcepack/cozyui-plus).
+
+Que Fogg05 descanse em paz. Sua obra será lembrada.

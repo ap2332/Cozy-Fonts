@@ -17,4 +17,6 @@ Cozy Fonts حزمة موارد للعبة Minecraft: Java Edition تحتفظ ف�
 
 ## المشروع الأصلي
 
-الحزمة الكاملة CozyUI Plus من تصميم 零雾〇五 (Fogg05، توفي في عام 20XX)، وهي متاحة على [GitHub](https://github.com/Fogg05/CozyUI-Plus) أو [Modrinth](https://modrinth.com/resourcepack/cozyui-plus).
+الحزمة الكاملة CozyUI Plus من تصميم 零雾〇五 (Fogg05، توفي في عام 2025)، وهي متاحة على [GitHub](https://github.com/Fogg05/CozyUI-Plus) أو [Modrinth](https://modrinth.com/resourcepack/cozyui-plus).
+
+رحم الله Fogg05. سيظل إبداعه حاضرًا في الذاكرة.
